@@ -1,0 +1,50 @@
+:root {
+  /* ألوان الخلفية والنص */
+  --color-darksest: #1c1e22; /* أغمق قليلًا وأكثر هدوءًا */
+  --color-dark: #2a2d33;     /* متناسق مع اللون الأغمق */
+  --color-light: #f5f5f5;    /* أبيض مخفف ليكون لطيفًا للعين */
+  
+  /* اللون الأساسي */
+  --color-primary: #e63946;   /* أحمر دافئ متناسق */
+  
+  /* أيقونات */
+  --color-icons: #f1fa8c;     /* أصفر فاتح لطيف مع الأحمر والأزرق */
+  
+  /* الخلفية العامة */
+  --color-bg-body: var(--color-darksest);
+  
+  /* المسافات والحواف */
+  --distance-primary: 40px;    /* تقليل قليلًا ليكون أكثر انسجامًا */
+  --padding-primary: var(--distance-primary);
+  --margin-primary: var(--distance-primary);
+  --border-radius-primary: 20px; /* أقل حدة لتوازن مع الأبعاد */
+  
+  /* أوزان الخط */
+  --font-weight-bold: 700;
+  --font-weight-normal: 400;
+}
+
+body {
+  background-color: #1a2a6c; /* أزرق غامق متدرج أكثر هدوءًا */
+  color: var(--color-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-icons);
+}

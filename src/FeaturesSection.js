@@ -3,7 +3,7 @@ import React from "react";
 import PropTypes from "prop-types";
 import { Link } from "react-router-dom";
 
-// البيانات الافتراضية للتطبيقات
+// المسارات متوافقة مع HashRouter و GitHub Pages
 const DEFAULT_FEATURES = [
   {
     icon: "🇧🇷",
@@ -67,7 +67,7 @@ const DEFAULT_FEATURES = [
       "قم بتنظيم أعمالك اليومية وتتبع إنجازاتك بسهولة وفعالية.",
     bg: "#f0f9ff",
     cta: {
-      label: "ابدأ بإدارة مهامك",
+      label: "ابدأ بإدارة مهامي",
       href: "/TodoApp",
     },
   },
@@ -103,7 +103,6 @@ export default function FeaturesSection({
 
         {/* بطاقات التطبيقات */}
         <div className="row gx-4 gy-4">
-
           {features.map((f, idx) => (
             <div
               key={f.cta?.href || idx}
@@ -162,21 +161,18 @@ export default function FeaturesSection({
                 {/* زر الانتقال */}
                 {f.cta?.href && (
                   <div className="card-footer bg-transparent border-0">
-
                     <Link
                       to={f.cta.href}
                       className="btn btn-sm btn-outline-primary"
                     >
                       {f.cta.label || "المزيد"}
                     </Link>
-
                   </div>
                 )}
 
               </article>
             </div>
           ))}
-
         </div>
       </div>
     </section>
